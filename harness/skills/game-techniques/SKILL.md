@@ -76,6 +76,7 @@ description: Apply the gook-lab game technique checklist (input forgiveness, hit
   묻히므로 어두운 테두리나 바탕을 같이 둔다.
 - 등속 애니메이션을 쓰지 않는다. UI · 이펙트는 이징을 건다.
 - 게임 화면 문구는 서술형으로 쓰지 않는다 — 이름 · 숫자만(`playbooks/game-build-prompt.md` 「게임 UI 문구」).
+- 문구를 고칠 때는 같은 문서 「문구 고치기 패턴」의 전후 공식 · 점검 도구를 쓴다. 안내 대사는 해요체 문장이고 화살표 사슬로 줄이지 않는다.
 - 정지 상태에도 미세한 움직임을 둔다.
 - 꾸밈이 바뀌어도 판정 크기는 바꾸지 않는다.
 
