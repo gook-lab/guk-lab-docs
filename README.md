@@ -37,6 +37,7 @@
 | [game-build-prompt](playbooks/game-build-prompt.md) | 게임 제작 프롬프트 틀 — 우선순위 · 숫자 목표 · 화면만 보는 비평가 · 끝 조건 · UI 문구는 개조식 |
 | [game-demo-release](playbooks/game-demo-release.md) | 게임 공개 데모 마감 — 시작 · 실패 화면 · 소리 풀기 · 익명 판 기록 · 용량 · 휴대폰 화면 |
 | [game-asset-hub](playbooks/game-asset-hub.md) | 게임 공용 에셋 허브 — 묶음 카탈로그 · Release zip · 골라 받기 · 라이선스 허용 목록 |
+| [game-techniques](playbooks/game-techniques.md) | 게임 기법 체크리스트 — 조작감 · 판정 · 카메라 · 랜덤 · 맵 생성 · 연출, 기법마다 지킬 것 한 줄과 근거 영상 |
 | [verification-gate](playbooks/verification-gate.md) | 기존 부채는 베이스라인으로 고정, **늘어난 것만** 실패 처리 |
 | [cross-session-collab](playbooks/cross-session-collab.md) | 두 에이전트 세션이 한 레포에서 같이 일하는 법 |
 | [publishing](playbooks/publishing.md) | 공개 전 확인 목록 — 상용 에셋·용량·비밀정보 |

@@ -31,6 +31,7 @@ If yes, it belongs in that repository.
 | [balance-harness](playbooks/balance-harness.md) | Tune game difficulty with skill-tiered virtual players, a targets file, and override experiments |
 | [game-demo-release](playbooks/game-demo-release.md) | Finish a public game demo: loading and failure screens, audio unlock, anonymous run records, download size, and phone layouts |
 | [game-asset-hub](playbooks/game-asset-hub.md) | Shared game asset hub: bundle catalog, Release zips, selective fetch, and a license allowlist |
+| [game-techniques](playbooks/game-techniques.md) | Game technique checklist: input forgiveness, hit detection, camera, randomness, level generation, and presentation, each with one rule and its source video |
 | [verification-gate](playbooks/verification-gate.md) | Baseline existing debt and fail only when it grows |
 | [cross-session-collab](playbooks/cross-session-collab.md) | Coordinate two agent sessions working in one repository |
 | [publishing](playbooks/publishing.md) | Check assets, repository size, and secrets before publishing |
